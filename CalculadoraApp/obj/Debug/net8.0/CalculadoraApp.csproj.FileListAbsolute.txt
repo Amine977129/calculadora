@@ -1,0 +1,11 @@
+D:\Users\Alum\Desktop\calculadora\CalculadoraApp\bin\Debug\net8.0\CalculadoraApp.deps.json
+D:\Users\Alum\Desktop\calculadora\CalculadoraApp\bin\Debug\net8.0\CalculadoraApp.dll
+D:\Users\Alum\Desktop\calculadora\CalculadoraApp\bin\Debug\net8.0\CalculadoraApp.pdb
+D:\Users\Alum\Desktop\calculadora\CalculadoraApp\obj\Debug\net8.0\CalculadoraApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\Alum\Desktop\calculadora\CalculadoraApp\obj\Debug\net8.0\CalculadoraApp.AssemblyInfoInputs.cache
+D:\Users\Alum\Desktop\calculadora\CalculadoraApp\obj\Debug\net8.0\CalculadoraApp.AssemblyInfo.cs
+D:\Users\Alum\Desktop\calculadora\CalculadoraApp\obj\Debug\net8.0\CalculadoraApp.csproj.CoreCompileInputs.cache
+D:\Users\Alum\Desktop\calculadora\CalculadoraApp\obj\Debug\net8.0\CalculadoraApp.dll
+D:\Users\Alum\Desktop\calculadora\CalculadoraApp\obj\Debug\net8.0\refint\CalculadoraApp.dll
+D:\Users\Alum\Desktop\calculadora\CalculadoraApp\obj\Debug\net8.0\CalculadoraApp.pdb
+D:\Users\Alum\Desktop\calculadora\CalculadoraApp\obj\Debug\net8.0\ref\CalculadoraApp.dll
